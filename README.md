@@ -1,0 +1,2 @@
+# Blog de Herencia Cultural Cubana
+Subir el contenido de esta carpeta a la raíz del repositorio GitHub Pages. Configurar Pages desde la rama principal y el dominio blog.herenciaculturalcubana.org. Los 271 artículos están en `_posts`; los 16 borradores en `_drafts` no se publican por defecto. La página independiente está en `paginas`. El comentario no se publica. Se conserva HTML original dentro de Markdown para preservar imágenes, enlaces y formato. Las imágenes externas dependen de su alojamiento original.

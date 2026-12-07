@@ -1,0 +1,18 @@
+title: Herencia Cultural Cubana
+description: Historia, cultura y patrimonio cubano.
+url: https://blog.herenciaculturalcubana.org
+baseurl: ""
+lang: es
+timezone: America/New_York
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [README.md, plantillas]
