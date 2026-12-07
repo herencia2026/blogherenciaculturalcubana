@@ -19,4 +19,3 @@ Dentro del antiguo colegio viven madres solteras, ancianos y niños pequeños. A
 
 
 La Salle se ha convertido en una imagen contundente de la realidad social cubana actual. Un lugar construido para educar generaciones enteras hoy funciona como refugio de familias atrapadas por la crisis económica y la falta de vivienda. Y mientras las paredes del edificio siguen deteriorándose, quienes viven allí intentan resistir día tras día.
-{% endraw %}
