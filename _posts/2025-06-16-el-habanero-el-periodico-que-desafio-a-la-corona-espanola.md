@@ -1,0 +1,18 @@
+---
+layout: post
+title: 'El Habanero: El periódico que desafió a la Corona Española'
+date: '2025-06-16T06:46:00-04:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '6300642337995613029'
+permalink: /2025/06/el-habanero-el-periodico-que-desafio-la.html
+image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBBVMUF0dXq6HJAj20_tZAuInYb7p3A-gxTQpZoYa7KDqxfG_9z1WuZL0xsxpHI-la0hwwp0frVRty16gE5JkhgKIZKXBg6bYhRflICn31Xd3lIp6c5RmhvU6nKi1IcI_0zUp53I9ytLJ8v0kLh-23TYYzl5RcHQWbe5KQdnev3NZZ2POvCbyZ3EaV7WQ/s320/el%20habanero%20libro_.jpg
+description: En 1825, el gobierno español emitió una Real Orden que prohibía la entrada
+  del periódico El Habanero a Cuba y a todas las posesiones de la corona. No era una
+  publicación militar ni armada, sino un periódico escrito por u
+---
+
+{% raw %}
+<span style="font-family: verdana; font-size: large;">En 1825, el gobierno español emitió una Real Orden que prohibía la entrada del periódico El Habanero a Cuba y a todas las posesiones de la corona. No era una publicación militar ni armada, sino un periódico escrito por un sacerdote: Félix Varela. ¿Qué tanto podía temer la Corona a un papel impreso? Mucho. <br /><br />El Habanero contenía ideas revolucionarias, denuncias sociales, y sobre todo, una propuesta de independencia basada en la razón, la moral y la soberanía. No era un llamado a la violencia, sino a la conciencia. Desde Nueva York, Varela escribió, imprimió y distribuyó miles de ejemplares que entraban a Cuba de forma clandestina, burlando la censura oficial.</span><div><span style="font-family: verdana; font-size: large;"><br /></span></div><div><table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto;"><tbody><tr><td style="text-align: center;"><span style="margin-left: auto; margin-right: auto;"><a href="https://amzn.to/45Z6Hed" rel="nofollow" target="_blank"><img border="0" data-original-height="1360" data-original-width="907" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBBVMUF0dXq6HJAj20_tZAuInYb7p3A-gxTQpZoYa7KDqxfG_9z1WuZL0xsxpHI-la0hwwp0frVRty16gE5JkhgKIZKXBg6bYhRflICn31Xd3lIp6c5RmhvU6nKi1IcI_0zUp53I9ytLJ8v0kLh-23TYYzl5RcHQWbe5KQdnev3NZZ2POvCbyZ3EaV7WQ/s320/el%20habanero%20libro_.jpg" width="213" /></a></span></td></tr><tr><td class="tr-caption" style="text-align: center;"><a href="https://amzn.to/45Z6Hed" rel="nofollow" target="_blank">Disponible en Amazon.com</a></td></tr></tbody></table><br /><span style="font-family: verdana; font-size: large;"><br />Ese miedo del poder a la palabra sigue vigente. Porque lo que más teme un régimen opresor no es un ejército, sino una idea que despierta conciencias.</span></div><div><span style="font-family: verdana; font-size: large;"><h3 style="text-align: center;"><span style="color: #f1c232;">Frases y Pensamientos del Padre Varela</span></h3><div>-Nada hay más respetable que la firmeza de carácter en los hombres, y la ingenuidad.</div><div><br /></div><div>-Todo bien nos viene de Dios, y la justicia, que es una de las principales virtudes, no puede tener otro origen: el que la quebranta ofende a Dios, y en vano se justificará ante los hombres.</div><br /></span><h3 style="text-align: left;"><span style="color: #f1c232; font-family: verdana; font-size: large;">Créditos y Fuente</span></h3><div><span style="font-family: verdana; font-size: large;"> Los textos, citas y referencias utilizados en estos artículos provienen del boletín oficial Ecos Varelianos, publicado por la Fundación Félix Varela de Miami.<br /> Contacto: ecosvarelianos@gmail.com</span><br /></div></div>
+{% endraw %}

@@ -1,0 +1,22 @@
+---
+layout: post
+title: 'Arquímedes Pous (1880–1926): Gloria del teatro cubano'
+date: '2025-08-23T21:34:00.003000-04:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '4367588267209913094'
+permalink: /2025/08/arquimedes-pous-18801926-gloria-del.html
+image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPw78FQ6bQjNfUSK3y0DJGuGBYsAExprvaf0OD9Je0nTJRUvJc46hWYMNrZIc96rY8mUeJB938QMUe9qm7UbAPaKYbFxrwbRzAm5Zey-YE2QGyt2wyKRCDAKLqp3q2l2hIbyBquqpWojk_I197FTU92DKGed2ZbN4GfdExT0-kHh_6TAtVTR02viiMBkA/w640-h350/tc8.jpg
+description: 'Arquímedes Pous fue uno de los actores y directores más destacados del
+  teatro bufo cubano , género que mezclaba sátira, humor y música para reflejar la
+  idiosincrasia criolla. Nació en Guanabacoa y desde muy joven mostró '
+---
+
+{% raw %}
+<p><span style="font-size: large;"><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Arqu%C3%ADmedes+Pous&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank"></a></span></p><div class="separator" style="clear: both; text-align: center;"><span style="font-size: large;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPw78FQ6bQjNfUSK3y0DJGuGBYsAExprvaf0OD9Je0nTJRUvJc46hWYMNrZIc96rY8mUeJB938QMUe9qm7UbAPaKYbFxrwbRzAm5Zey-YE2QGyt2wyKRCDAKLqp3q2l2hIbyBquqpWojk_I197FTU92DKGed2ZbN4GfdExT0-kHh_6TAtVTR02viiMBkA/s1408/tc8.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="768" data-original-width="1408" height="350" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPw78FQ6bQjNfUSK3y0DJGuGBYsAExprvaf0OD9Je0nTJRUvJc46hWYMNrZIc96rY8mUeJB938QMUe9qm7UbAPaKYbFxrwbRzAm5Zey-YE2QGyt2wyKRCDAKLqp3q2l2hIbyBquqpWojk_I197FTU92DKGed2ZbN4GfdExT0-kHh_6TAtVTR02viiMBkA/w640-h350/tc8.jpg" width="640" /></a></span></div><span style="font-size: large;"><br />Arquímedes Pous fue uno de los actores y directores más destacados del <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=teatro+bufo+cubano&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank">teatro bufo cubano</a>, género que mezclaba sátira, humor y música para reflejar la idiosincrasia criolla. Nació en <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Guanabacoa&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank">Guanabacoa</a> y desde muy joven mostró inclinación hacia la actuación, vinculándose a compañías locales y luego destacándose en los principales teatros de <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=La+Habana&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank">La Habana</a>.</span><p></p>
+<p data-end="2510" data-start="2206"><span style="font-size: large;">Su gran mérito fue rescatar y revitalizar el teatro bufo en un momento en que comenzaba a decaer frente a la influencia de las <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=revistas+espa%C3%B1olas&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank">revistas españolas</a> y el teatro extranjero. Con carisma y talento, supo conectar con el público popular, que encontraba en sus obras un reflejo de la vida cotidiana en la isla.</span></p>
+<p data-end="2799" data-start="2512"><span style="font-size: large;">Pous no solo actuó: también dirigió y formó parte de varias compañías teatrales, tanto en Cuba como en <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Puerto+Rico&amp;bbid=1204675199774471105&amp;bpid=4367588267209913094" target="_blank">Puerto Rico</a>. Su estilo se caracterizaba por la exageración cómica, los gestos expresivos y la capacidad de improvisar, lo que lo convirtió en un referente del humor escénico criollo.</span></p>
+<p data-end="3099" data-start="2801"><span style="font-size: large;">Una de sus contribuciones más duraderas fue haber creado personajes caricaturescos que representaban tipos sociales cubanos: el gallego, el negrito, el guajiro. Estos arquetipos, aunque con tintes de parodia, sirvieron para construir un imaginario teatral reconocible para el público de la época.</span></p>
+<p data-end="3349" data-start="3101"><span style="font-size: large;">Murió en 1926, relativamente joven, pero dejó tras de sí una generación de actores y actrices inspirados por su estilo. Su nombre sigue asociado a la época dorada del teatro bufo y a la construcción de una identidad teatral auténticamente cubana.</span></p>
+{% endraw %}

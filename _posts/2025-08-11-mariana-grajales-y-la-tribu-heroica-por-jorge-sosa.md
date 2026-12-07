@@ -1,0 +1,23 @@
+---
+layout: post
+title: Mariana Grajales y la Tribu Heroica Por Jorge Sosa
+date: '2025-08-11T18:19:00-04:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '3376044072047515995'
+permalink: /2025/08/mariana-grajales-y-la-tribu-heroica-por.html
+image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB-QFp8_9Ph0oDTKId6IRlZgeMiaXV5yhUwcXCluFVvG2IbcgXRd265V8RNhSz_Ef2yO__BNzSyGElYaKH_Cv_YZAiTQJwLEIrY92o6SKUUcSug-4JEoslFmRkolRhlwGq97WnxwSuqWE1mfWdQ-KWp6ZupnxdPCZQQd8KWownCmYA4cYhuZF3ECkU4k8/w400-h225/mariana%20grajales%20thumbnail.jpg
+description: Mariana Grajales y la Tribu Heroica Por Jorge Sosa (Extracto del artículo
+  original publicado en la Revista Herencia Volumen 26, Número 1, Mayo, 2020) Mariana
+  Grajales, conocida como La Madre de Cuba , es ejemplo insupera
+---
+
+{% raw %}
+<p><span style="font-size: large;">&nbsp;<strong data-end="124" data-start="85">Mariana Grajales y la Tribu Heroica&nbsp;</strong></span><em data-end="143" data-start="127"><span style="font-size: large;">Por Jorge Sosa</span></em></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB-QFp8_9Ph0oDTKId6IRlZgeMiaXV5yhUwcXCluFVvG2IbcgXRd265V8RNhSz_Ef2yO__BNzSyGElYaKH_Cv_YZAiTQJwLEIrY92o6SKUUcSug-4JEoslFmRkolRhlwGq97WnxwSuqWE1mfWdQ-KWp6ZupnxdPCZQQd8KWownCmYA4cYhuZF3ECkU4k8/s1280/mariana%20grajales%20thumbnail.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="720" data-original-width="1280" height="225" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB-QFp8_9Ph0oDTKId6IRlZgeMiaXV5yhUwcXCluFVvG2IbcgXRd265V8RNhSz_Ef2yO__BNzSyGElYaKH_Cv_YZAiTQJwLEIrY92o6SKUUcSug-4JEoslFmRkolRhlwGq97WnxwSuqWE1mfWdQ-KWp6ZupnxdPCZQQd8KWownCmYA4cYhuZF3ECkU4k8/w400-h225/mariana%20grajales%20thumbnail.jpg" width="400" /></a></div><br /><p><em data-end="143" data-start="127"><span style="color: #f1c232; font-size: large;">(Extracto del artículo original publicado en la Revista Herencia Volumen 26, Número 1, Mayo, 2020)</span></em></p>
+<p data-end="492" data-start="147"><span style="font-size: large;">Mariana Grajales, conocida como <em data-end="197" data-start="179">La Madre de Cuba</em>, es ejemplo insuperable de sacrificio y patriotismo. Nacida según distintas fuentes en 1808 o 1815 en Santiago de Cuba, hija de padres dominicanos y de sangre antillana, creció en un hogar humilde con sólida formación religiosa. Supo leer y escribir, y desde joven cultivó amor por la Patria.</span></p>
+<p data-end="928" data-start="494"><span style="font-size: large;">En 1831 se casó con Fructuoso Regueiferos, con quien tuvo cuatro hijos. Viuda en 1840, contrajo matrimonio en 1843 con Marcos Maceo, de origen discutido (cubano o venezolano). Entre ambos criaron a los hijos de matrimonios previos y tuvieron diez propios, formando la célebre “Tribu Heroica”. Vivían entre Santiago y la finca Majaguabo, donde educaban con disciplina, fe y habilidades militares a todos sus hijos, hombres y mujeres.</span></p>
+<p data-end="1398" data-start="930"><span style="font-size: large;">En 1868, al estallar la Guerra de los Diez Años, Mariana apoyó que Antonio, Justo y José se unieran a la lucha, haciéndoles jurar “libertar la Patria o morir por ella”. Antonio Maceo, el <em data-end="1134" data-start="1117">Titán de Bronce</em>, participó en más de 800 combates, fue herido 27 veces y alcanzó el grado de Lugarteniente General. La familia sufrió grandes pérdidas: murieron su esposo Marcos, varios hijos en combate o por enfermedades, y solo Marcos Maceo hijo vio la independencia en 1902.</span></p>
+<p data-end="1762" data-start="1400"><span style="font-size: large;">Mariana misma participó como mambisa: curó heridos, recogió combatientes del campo de batalla (sin importar bando) y alentó la rebeldía, como en la Protesta de Baraguá. Perseguida por las autoridades españolas, se exilió en Jamaica tras el Pacto del Zanjón (1879). Allí recibió dos visitas de José Martí, quien dijo: “Es la mujer que más ha movido mi corazón”.</span></p>
+<p data-end="2064" data-start="1764"><span style="font-size: large;">Falleció en Kingston el 27 de noviembre de 1893. Sus restos fueron repatriados en 1923 y reposan en el Cementerio de Santa Efigenia junto a familiares. Mariana simboliza la unión entre familia y Patria, y su ejemplo de dignidad y entrega permanece como legado de la mujer mambisa y madre de héroes.</span></p><p data-end="2064" data-start="1764"><span style="font-size: large;">Adquiera la revista en nuestro Sitio Web <a href="https://herenciaculturalcubana.org/en/product/cuban-cultural-heritage-magazine-vol-26-no-1-mayo-2020/" target="_blank">aquí</a></span></p>
+{% endraw %}

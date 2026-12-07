@@ -1,0 +1,29 @@
+---
+layout: post
+title: MONUMENT TO ANTONIO MACEO by Dr. Alberto S. Bustamante
+date: '2025-07-17T19:46:00-04:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '5438541186730766689'
+permalink: /2025/07/monument-to-antonio-maceo-dr-alberto-s.html
+image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO3JNGTuYxb1HvT4pgjjo6QHHOC_MKqkhwRiM2auwngvzBy3Qs7tliWENUjkDsWXSKkWn2n9qUt1UaJknHJ1hyij6kIosZ6r9TdxDyp0lFYAcsGM00YD8Tu3vBl_vmWN2DXrCjoDmSQvI7XgPkJIvXm0UBJ74JL1vgQWw6LEb9DiJpFKF8xSlB2bWLoIM/s320/MONUMENTO%20A%20ANTONIO%20MACEO%20250X.jpg
+description: 'MONUMENT TO ANTONIO MACEO by Dr. Alberto S. Bustamante “Bold and daring,
+  he never again turned his weapons against the laws of the Republic and fought until
+  death…” Fourteen years after the Inauguration of the Republic, '
+---
+
+{% raw %}
+<p><span style="font-size: large;"></span></p><div class="separator" style="clear: both; text-align: center;"><span style="font-size: large;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO3JNGTuYxb1HvT4pgjjo6QHHOC_MKqkhwRiM2auwngvzBy3Qs7tliWENUjkDsWXSKkWn2n9qUt1UaJknHJ1hyij6kIosZ6r9TdxDyp0lFYAcsGM00YD8Tu3vBl_vmWN2DXrCjoDmSQvI7XgPkJIvXm0UBJ74JL1vgQWw6LEb9DiJpFKF8xSlB2bWLoIM/s321/MONUMENTO%20A%20ANTONIO%20MACEO%20250X.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="321" data-original-width="250" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO3JNGTuYxb1HvT4pgjjo6QHHOC_MKqkhwRiM2auwngvzBy3Qs7tliWENUjkDsWXSKkWn2n9qUt1UaJknHJ1hyij6kIosZ6r9TdxDyp0lFYAcsGM00YD8Tu3vBl_vmWN2DXrCjoDmSQvI7XgPkJIvXm0UBJ74JL1vgQWw6LEb9DiJpFKF8xSlB2bWLoIM/s320/MONUMENTO%20A%20ANTONIO%20MACEO%20250X.jpg" width="249" /></a></span></div><span style="font-size: large;"><br /><strong data-end="76" data-start="55"><br /></strong></span><p></p><p><span style="font-size: large;"><strong data-end="76" data-start="55">MONUMENT TO ANTONIO MACEO by&nbsp;</strong></span><em data-end="106" data-start="79"><span style="font-size: large;">Dr. Alberto S. Bustamante</span></em></p>
+<blockquote data-end="219" data-start="108">
+<p data-end="219" data-start="110"><span style="font-size: large;">“Bold and daring, he never again turned his weapons against the laws of the Republic and fought until death…”</span></p>
+</blockquote>
+<p data-end="1059" data-start="221"><span style="font-size: large;">Fourteen years after the Inauguration of the Republic, the monument to the “Bronze Titan” was unveiled on May 20, 1916, next to the Havana seawall, at the intersection of Belascoaín, San Lázaro, and Marina streets, not far from the Casa de Beneficencia, where the National Bank of Cuba would later be built, today occupied by a hospital. The monument is made of marble and granite, with extraordinary bronze sculptures representing “Patriotic Love, Sacrifice, Thought, Justice, Action, and the Law.” On a higher level, the redemptive epic of the war is depicted with the triumph of the Republic, the <em data-end="828" data-start="821">mambí</em>, and the impressive sculpture of “Victory.” Atop the marble pedestal stands the equestrian statue of Antonio Maceo, the “Bronze Titan,” with his back to the sea, proudly facing the Emerging Republic to which he dedicated his life.</span></p>
+<p data-end="1592" data-start="1061"><span style="font-size: large;">At the age of twenty-three, during the Ten Years’ War, Maceo joined the forces of General Máximo Gómez. On December 7, 1896, he died in San Pedro, Punta Brava, after carrying out the legendary and incredible invasion from the East to the West. The firm and well-drawn line of conduct of General Maceo symbolically begins with the invasion at the fields of Baraguá, the same place where, years earlier, he had voiced his protest at the signing of the document ending the Ten Years’ War without achieving Cuba’s independence in 1878.</span></p>
+<p data-end="1869" data-start="1594"><span style="font-size: large;">Preparations for the inauguration of the monument began under Cuban President General José Miguel Gómez, and the unveiling took place during the presidency of Mario García Menocal. The placement of the monument was overseen by Mr. José R. Villalón, Secretary of Public Works.</span></p>
+<p data-end="2268" data-start="1871"><span style="font-size: large;">The tribute in stone and bronze was the work of the talented sculptor Domenico Boni, who appears in the photograph in his Madrid studio with several of the sculptures that form part of the monument. General Maceo holds a prominent place among the Immortals of American Liberty; his military tactics are an example studied in many military academies in the United States, Europe, and Latin America.</span></p>
+<p data-end="3098" data-start="2270"><span style="font-size: large;">Just as Cubans in 1896 refused to accept the death of their legendary hero, he later became a source of inspiration and struggle up to victory, due to his nobility and bravery — an example for new generations of Cubans.<br data-end="2492" data-start="2489" />
+The monument to Maceo, by Domenico Boni, is considered one of the foremost monuments of Republican Cuba, and for that reason, we have chosen to highlight it in the magazine <em data-end="2675" data-start="2665">HERENCIA</em>.<br data-end="2679" data-start="2676" />
+The figure of the “Bronze Titan” lives on in the hearts of all Cubans, and his call to charge, “al machete,” is frequently seen written, often subversively, in parks and public spaces throughout our suffering homeland.<br data-end="2900" data-start="2897" />
+It is ironic that in Maceo Park, at the foot of this very monument, a popular uprising broke out in August 1995, with the same cries for independence heard a hundred years before: “Viva Cuba Libre!”</span></p>
+{% endraw %}
