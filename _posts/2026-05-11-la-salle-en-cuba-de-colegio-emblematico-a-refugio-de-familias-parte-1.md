@@ -8,7 +8,7 @@ description: 'La Salle en Cuba: de colegio emblemático a refugio de familias (P
   1) En medio de la crisis habitacional que atraviesa Cuba, el antiguo colegio La
   Salle, en La Habana, se ha transformado en algo muy distinto a lo que '
 ---
-title="La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 1)" 
+"La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 1)" 
 EN medio de la crisis habitacional que atraviesa Cuba, el antiguo colegio La Salle, en La Habana, se ha transformado en algo muy distinto a lo que fue durante décadas. Lo que antes era un símbolo de educación y formación religiosa, hoy sirve de refugio improvisado para decenas de familias que no encontraron otra salida. Entre aulas destruidas, techos dañados y pasillos abandonados, hombres, mujeres y niños intentan construir una vida en condiciones extremadamente precarias.
 
 Muchas de las personas que hoy viven dentro de La Salle llegaron desde provincias orientales como Granma, Guantánamo y Santiago de Cuba. Algunos perdieron sus viviendas tras el paso de ciclones; otros emigraron hacia la capital buscando oportunidades, estabilidad o atención médica para sus hijos. La mayoría coincide en que terminaron allí porque simplemente no tenían otro lugar donde quedarse.
