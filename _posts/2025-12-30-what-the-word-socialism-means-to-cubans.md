@@ -1,0 +1,18 @@
+---
+layout: post
+title: WHAT THE WORD “SOCIALISM” MEANS TO CUBANS
+date: '2025-12-30T06:42:00-05:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '4620065811954197026'
+permalink: /2025/12/what-word-socialism-means-to-cubans.html
+image: https://blogger.googleusercontent.com/img/a/AVvXsEjIIK2O2lFmFpLw1FPteDOVbt8a8_nKxCAzBsgJr-aKpHSkPOuiSReSgWf_4SuDPEQYaoxPmBNCZ_UmU4V03xz2Y3Bd7Td5Y_qs7pvifIpBjFLFL0anfgXpAJGYNMjKDNQsMhwWTrt1brlMHe8VKFtwzS-ZxV7N9LXfuOQgZ1uIIwG5fiRknKKl04U412w=w640-h426
+description: WHAT THE WORD “SOCIALISM” MEANS TO CUBANS For a Cuban, the word “socialist”
+  isn’t an idea.  It’s a scar.  It’s not a college debate or a trending slogan.  It’s
+  personal history carved into our families, our memories, our
+---
+
+{% raw %}
+<br /><br /><h1 style="text-align: left;"> WHAT THE WORD “SOCIALISM” MEANS TO CUBANS</h1><span style="font-size: large;"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/a/AVvXsEjIIK2O2lFmFpLw1FPteDOVbt8a8_nKxCAzBsgJr-aKpHSkPOuiSReSgWf_4SuDPEQYaoxPmBNCZ_UmU4V03xz2Y3Bd7Td5Y_qs7pvifIpBjFLFL0anfgXpAJGYNMjKDNQsMhwWTrt1brlMHe8VKFtwzS-ZxV7N9LXfuOQgZ1uIIwG5fiRknKKl04U412w" style="margin-left: 1em; margin-right: 1em;"><img alt="WHAT THE WORD SOCIALISM MEANS" data-original-height="533" data-original-width="800" height="426" src="https://blogger.googleusercontent.com/img/a/AVvXsEjIIK2O2lFmFpLw1FPteDOVbt8a8_nKxCAzBsgJr-aKpHSkPOuiSReSgWf_4SuDPEQYaoxPmBNCZ_UmU4V03xz2Y3Bd7Td5Y_qs7pvifIpBjFLFL0anfgXpAJGYNMjKDNQsMhwWTrt1brlMHe8VKFtwzS-ZxV7N9LXfuOQgZ1uIIwG5fiRknKKl04U412w=w640-h426" title="WHAT THE WORD SOCIALISM MEANS" width="640" /></a></div><br /><br />For a Cuban, the word “socialist” isn’t an idea.  It’s a scar.  It’s not a college debate or a trending slogan.  It’s personal history carved into our families, our memories, our blood.<br /><br />It’s the sound of a door closing behind someone who never came back.  It’s the whisper of a mother warning her child not to speak too loud.  It’s the silence of a father staring out at the ocean, knowing freedom is somewhere past it, but he may never reach it.<br /><br />It’s ration cards that could never feed you.  It’s the hunger that wasn’t just for food, but for truth.  It’s fear stitched into every conversation, knowing one wrong word could cost you everything.<br /><br />For Cubans, “socialism” means neighbors disappearing.  It means<br />your priest was replaced by propaganda. It means your voice was erased, your art forbidden, your dreams reclassified as crimes.<br /><br />So, when we see crowds in New York cheering for a man who calls himself a “socialist”, when we hear them celebrate what destroyed our homeland, we don’t hear progress.  We hear pain.  We hear ghosts.<br /><br />You’re not watching politics.<br />You’re watching a people relive their trauma in real time.<br />You’re watching the children of exile watch history try to repeat itself, this time in the country that once saved them.<br /><br />Socialism isn’t compassion in. It’s control disguised as kindness.   It promises equality, but it delivers silence.  It sells hope and hands you hunger.<br /><br />Cuba was once beautiful.   We had laughter, music, food, freedom.  Then came the slogans. The “new dawn.”  The “for the people.” And, within years, it all turned gray.<br /><br />So yes, when we speak, when we warn, when we cry, it’s not because we hate.  It’s because we remember.<br />We remember what it feels like to lose everything to those same words you now cheer.<br /><br />Don’t make our pain your politics.<br />Listen before history repeats itself.</span>
+{% endraw %}
