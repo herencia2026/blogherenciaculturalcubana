@@ -1,0 +1,17 @@
+---
+layout: post
+title: 'CONEXIONES ENTRE EL PADRE FÉLIX VARELA Y JOSÉ MARTÍ Por: PADRE FIDEL RODRIGUEZ'
+date: '2026-06-11T10:48:52.197000-04:00'
+author: Pedroso Publishing Company LLC
+categories:
+- Sin categoría
+blogger_id: '7834697774258609719'
+image: https://herenciaculturalcubana.org/wp-content/uploads/2026/05/download-17-768x432.png
+description: 'CONEXIONES ENTRE EL PADRE FÉLIX VARELA Y JOSÉ MARTÍ Por: PADRE FIDEL
+  RODRIGUEZ El Padre Félix Varela fue un hombre del siglo XVIII que pensaba como un
+  hombre del siglo XIX. Nació en 1788 en La Habana y pasó su vida enseñ'
+---
+
+{% raw %}
+<br /><br /> <br /><br />CONEXIONES ENTRE EL PADRE FÉLIX VARELA Y JOSÉ MARTÍ<br /><br /><img src="https://herenciaculturalcubana.org/wp-content/uploads/2026/05/download-17-768x432.png" /><br /><br /><br />Por: PADRE FIDEL RODRIGUEZ<div><br />El Padre Félix Varela fue un hombre del siglo XVIII que pensaba como un hombre del siglo XIX. Nació en 1788 en La Habana y pasó su vida enseñando a los cubanos a pensar críticamente. José Martí lo llamaría años después “el que nos enseñó a pensar”. Esta conexión entre Varela y Martí no es accidental, es el hilo que une dos épocas de la lucha cubana. Varela plantó las semillas intelectuales que Martí convertirá en acción revolucionaria.<div><br />Varela fue sacerdote, filósofo, educador y patriota. Enseñó en el Seminario de San Carlos y sus estudiantes incluían a hombres como José de la Luz y Caballero, quien se convirtió en una figura central de la educación cubana. Varela no solo enseñaba matemáticas y filosofía, enseñaba libertad de pensamiento. En una isla bajo dominio español, permitir que los jóvenes pensaran por sí solos era un acto revolucionario. Fue perseguido por España y se exilió en Nueva York.</div><div><br />Martí llegó décadas después, ya en el siglo XIX, y encontró el legado de Varela vivo en la memoria de los cubanos. Martí visitó la tumba de Varela en San Agustín, Florida, y escribió sobre él con admiración profunda. Martí no era un pensador abstracto como Varela, era un hombre de acción, un revolucionario que llevaba a las masas. Pero ambos entendían que Cuba necesitaba libertad. Ambos creían que el pueblo cubano podía gobernar. Ambos sacrificaron sus vidas por esta idea.</div><div><br />La conexión entre Varela y Martí es la conexión entre la razón y la acción. Varela preparó el terreno intelectual para la revolución que Martí lideraría. Si Varela fue la mente que cuestionaba al poder, Martí fue el corazón que lo enfrentaba. Juntos, en diferentes épocas, definen lo que significa ser cubano: pensar libremente y actuar con convicción. Ni uno sin el otro habría sido suficiente.</div><div><br />Hoy, recordar a Varela y su conexión con Martí es recordar que los movimientos de liberación no surgen de la nada. Surgen de mentes que enseñan a otros a pensar, de corazones que se atreven a actuar. El Padre Félix Varela murió en el exilio, nunca vio a Cuba libre. Pero su influencia atravesó generaciones. Martí lo sabía. Todos los cubanos deberían saberlo.</div><div><br />Descubre en nuestro artículo completo cómo el Padre Varela y José Martí conectan en la historia de Cuba, sus enseñanzas compartidas y su impacto duradero en la nación. Lee más en nuestra revista para entender esta relación histórica fundamental.<br /><br />Lea el artículo completo haciéndose miembro en nuestro Sitio Web.</div></div>
+{% endraw %}

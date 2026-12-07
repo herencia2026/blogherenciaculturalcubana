@@ -1,0 +1,21 @@
+---
+layout: post
+title: La Colección Lagunillas y el sentido cívico del patrimonio cultural
+date: '2025-12-13T14:05:00-05:00'
+author: Cuban Cultural Heritage
+categories:
+- Sin categoría
+blogger_id: '6051938137876669892'
+description: La Colección Lagunillas y el sentido cívico del patrimonio cultural En
+  la Cuba republicana existió una colección de arte antiguo cuya magnitud y valor
+  cultural no tenían precedentes en el país ni en gran parte de América
+---
+
+{% raw %}
+<p>&nbsp;</p><h3 data-end="318" data-start="243"><strong data-end="318" data-start="247">La Colección Lagunillas y el sentido cívico del patrimonio cultural</strong></h3>
+<p data-end="862" data-start="320">En la <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Cuba&amp;bbid=1204675199774471105&amp;bpid=6051938137876669892" target="_blank">Cuba</a> republicana existió una colección de arte antiguo cuya magnitud y valor cultural no tenían precedentes en el país ni en gran parte de América Latina. Se trató de la <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Colecci%C3%B3n+Lagunillas&amp;bbid=1204675199774471105&amp;bpid=6051938137876669892" target="_blank">Colección Lagunillas</a>, reunida pacientemente por <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Oscar+B.+Lagunillas&amp;bbid=1204675199774471105&amp;bpid=6051938137876669892" target="_blank">Oscar B. Lagunillas</a>, un cubano que dedicó años de su vida a la adquisición de piezas auténticas procedentes de civilizaciones del mundo antiguo. Según describe la revista, su interés no se limitaba al coleccionismo privado, sino que respondía a una comprensión profunda del valor educativo y cultural de estos objetos.</p>
+<p data-end="1347" data-start="864">La colección incluía piezas del ámbito egipcio, griego, romano y de otras culturas clásicas, seleccionadas con criterio y conocimiento. No eran reproducciones ni adornos decorativos, sino objetos originales con un alto valor histórico. La revista subraya que, por su calidad y diversidad, la Colección Lagunillas podía compararse con acervos que solo se encontraban en grandes centros culturales internacionales, lo que la convertía en un caso excepcional dentro del contexto cubano.</p>
+<p data-end="1856" data-start="1349">Más allá del valor material de cada pieza, el significado de la colección residía en la visión que la sustentaba. Lagunillas concibió su labor como una contribución al <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=define+patrimonio+colectivo&amp;bbid=1204675199774471105&amp;bpid=6051938137876669892" target="_blank">patrimonio colectivo</a>, entendiendo que el acceso directo a objetos del mundo antiguo podía enriquecer la formación cultural del público cubano. En un país que consolidaba sus instituciones culturales, esta iniciativa representaba una oportunidad singular para ampliar horizontes educativos y fortalecer el vínculo con la historia universal.</p>
+<p data-end="2308" data-start="1858">El gesto que define esta historia fue la decisión de Oscar B. Lagunillas de donar la totalidad de su colección a la <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Rep%C3%BAblica+de+Cuba+historia&amp;bbid=1204675199774471105&amp;bpid=6051938137876669892" target="_blank">República de Cuba</a>. La revista destaca el carácter excepcional de este acto, tanto por la magnitud del patrimonio entregado como por el desprendimiento personal que implicó. Lagunillas pudo haber conservado las piezas como propiedad privada, venderlas o trasladarlas al extranjero, pero optó por integrarlas al acervo público del país.</p>
+<p data-end="2810" data-start="2310">La Colección Lagunillas pasó a formar parte del patrimonio cultural cubano bajo custodia institucional, pero su legado va más allá de su destino material. Representa un ejemplo de responsabilidad cívica y de compromiso con la cultura entendida como bien común. En la historia cultural de la República, este gesto silencioso y poco conocido ocupa un lugar destacado como muestra de cómo la iniciativa individual puede contribuir de manera decisiva al desarrollo y preservación del patrimonio nacional.</p>
+{% endraw %}
