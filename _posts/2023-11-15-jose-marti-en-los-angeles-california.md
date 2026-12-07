@@ -1,0 +1,18 @@
+---
+layout: post
+title: José Martí en Los Angeles California
+date: '2023-11-15T06:32:00-05:00'
+author: Cuban Cultural Heritage
+categories:
+- Sin categoría
+blogger_id: '1622969984460521641'
+permalink: /2023/11/jose-marti-en-los-angeles-california.html
+image: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpfTmwssISmWlkW6wgpOL1wswA3lj_5QAIrsqSUDohGuc0ZTmGCCcsDNjQ8Qgy63EgUwu3xdIolQICu-TASj_8dieZXmJ269plXsA4aLl7LZFx1pISCmzdVVBV6Ev_0ZDuJkWSPd1TmkXz-b8AqYgtOOatYAHQNKZOd9iZkLdJE0qLR5W7yiLTfxpACOH_/w494-h640/MARTI%20EN%20LOS%20ANGELES%20.jpg
+description: José Martí en Los Angeles California cortesía Dr. Alberto Sanchez de
+  Bustamante y Parajon, Jr. Publicado en La Revista Herencia Vol XXIX, No 1, Enero
+  2023
+---
+
+{% raw %}
+<h1 style="text-align: center;">&nbsp;José Martí en Los Angeles California</h1><p><br /></p><h4 style="text-align: left;"><span style="font-size: large; text-align: center;">cortesía Dr. Alberto Sanchez de Bustamante y Parajon, Jr.</span></h4><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpfTmwssISmWlkW6wgpOL1wswA3lj_5QAIrsqSUDohGuc0ZTmGCCcsDNjQ8Qgy63EgUwu3xdIolQICu-TASj_8dieZXmJ269plXsA4aLl7LZFx1pISCmzdVVBV6Ev_0ZDuJkWSPd1TmkXz-b8AqYgtOOatYAHQNKZOd9iZkLdJE0qLR5W7yiLTfxpACOH_/s2200/MARTI%20EN%20LOS%20ANGELES%20.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="2200" data-original-width="1700" height="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpfTmwssISmWlkW6wgpOL1wswA3lj_5QAIrsqSUDohGuc0ZTmGCCcsDNjQ8Qgy63EgUwu3xdIolQICu-TASj_8dieZXmJ269plXsA4aLl7LZFx1pISCmzdVVBV6Ev_0ZDuJkWSPd1TmkXz-b8AqYgtOOatYAHQNKZOd9iZkLdJE0qLR5W7yiLTfxpACOH_/w494-h640/MARTI%20EN%20LOS%20ANGELES%20.jpg" width="494" /></a></div><br /><p></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7monhzFTqUGC86ndxtyWJsKXxGCvjuGuiobWxtbJ4SHeeuzp7MGMVYGF9avTeaweyaJpltRatMEU_LP9V4MD4GBeCV8utl-lgMTAiGmZ4xWYu1P3FyWsUlTDuO6bJ-82ogxa6S-5sx1TavA2KUIhMd3hp990IoMMaumCRBSEquSLK0_zncPtB3Hh-Lkhe/s1962/MARTI%20EN%20LOS%20ANGELES%202.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1962" data-original-width="1533" height="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7monhzFTqUGC86ndxtyWJsKXxGCvjuGuiobWxtbJ4SHeeuzp7MGMVYGF9avTeaweyaJpltRatMEU_LP9V4MD4GBeCV8utl-lgMTAiGmZ4xWYu1P3FyWsUlTDuO6bJ-82ogxa6S-5sx1TavA2KUIhMd3hp990IoMMaumCRBSEquSLK0_zncPtB3Hh-Lkhe/w500-h640/MARTI%20EN%20LOS%20ANGELES%202.jpg" width="500" /></a></div><br /><h3 style="text-align: center;">Publicado en La Revista Herencia Vol XXIX, No 1, Enero 2023</h3><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXSVN6GjARzOC7wOM9oa6X-e087XFvoWdvdmXM_63a_YKn4B5x6RnIOxZIRxc2xNZ1CViNcBFjsNsFxDdEqIP8AoHqxtu2uWcIBkUg4_73GN-WCSm_9MJ2HFxEodUpyFFkWQW5W2pqdozuKvhyphenhyphen_rsd5SkmlRQFt6lHNqSBoL7YUY9AI8gPFHUOUvZxhnUV/s300/herencia-v-29-n-1-march-2023-233x300.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="300" data-original-width="233" height="300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXSVN6GjARzOC7wOM9oa6X-e087XFvoWdvdmXM_63a_YKn4B5x6RnIOxZIRxc2xNZ1CViNcBFjsNsFxDdEqIP8AoHqxtu2uWcIBkUg4_73GN-WCSm_9MJ2HFxEodUpyFFkWQW5W2pqdozuKvhyphenhyphen_rsd5SkmlRQFt6lHNqSBoL7YUY9AI8gPFHUOUvZxhnUV/s1600/herencia-v-29-n-1-march-2023-233x300.jpg" width="233" /></a></div><br /><p><br /></p>
+{% endraw %}
