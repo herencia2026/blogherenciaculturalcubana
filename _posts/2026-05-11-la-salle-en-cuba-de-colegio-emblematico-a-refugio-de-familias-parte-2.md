@@ -1,15 +1,12 @@
-
-
-layout: post title: 'La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2)' date: '2026-05-11T18:39:00-04:00' author: Pedroso Publishing Company LLC categories:
-
-- Sin categoría blogger\_id: '8127941712402948706' permalink: /2026/05/la-salle-en-cuba-de-colegio-emblematico\_11.html image: https://blogger.googleusercontent.com/img/a/AVvXsEgWpAL8BI8PXUVyzxDhWZCo10dKX1KteZ6TBvDMTKUAQf8KjgOjD252j622FkL6fn8IeO9cuHzz9w4zuMnTgj3yfYVD88g-c\_EWEBgEIrNiRqNLz45lMdsqUEdH\_PfG5nIN1ErGnPxA3l9XXXk9lBlDswHc2K-7C6\_LMjOTClDtrJwIa24SIV8Q-G01BJw=w640-h328 description: 'La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2) Pero vivir dentro del antiguo colegio La Salle no solo significa enfrentar el deterioro del edificio y la falta de recursos. Las familias que ocupa'
-
-
-# La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2)
-
-
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEgWpAL8BI8PXUVyzxDhWZCo10dKX1KteZ6TBvDMTKUAQf8KjgOjD252j622FkL6fn8IeO9cuHzz9w4zuMnTgj3yfYVD88g-c_EWEBgEIrNiRqNLz45lMdsqUEdH_PfG5nIN1ErGnPxA3l9XXXk9lBlDswHc2K-7C6_LMjOTClDtrJwIa24SIV8Q-G01BJw=w640-h328 "La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2)")](https://blogger.googleusercontent.com/img/a/AVvXsEgWpAL8BI8PXUVyzxDhWZCo10dKX1KteZ6TBvDMTKUAQf8KjgOjD252j622FkL6fn8IeO9cuHzz9w4zuMnTgj3yfYVD88g-c_EWEBgEIrNiRqNLz45lMdsqUEdH_PfG5nIN1ErGnPxA3l9XXXk9lBlDswHc2K-7C6_LMjOTClDtrJwIa24SIV8Q-G01BJw)
-
+---
+title: "La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2)"
+description: "La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2) Pero vivir dentro del antiguo colegio La Salle no solo significa enfrentar el deterioro del edificio y la falta de recursos."
+categories: ["Cuba"]
+# image: /assets/portada.webp
+# image_alt: "Descripción de la portada"
+# youtube_id: "ID_DEL_VIDEO"
+---
+"La Salle en Cuba: de colegio emblemático a refugio de familias (Parte 2)"
   
 Pero vivir dentro del antiguo colegio La Salle no solo significa enfrentar el deterioro del edificio y la falta de recursos. Las familias que ocupan el lugar también conviven con el miedo constante a ser desalojadas. Según varios testimonios, funcionarios y agentes policiales han acudido en diferentes ocasiones para advertirles que deben abandonar el inmueble.
 
