@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="paper reading"><a href="{{ '/' | relative_url }}">← Todos los artículos</a><h1>{{ page.title | escape }}</h1><p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d/%m/%Y' }}</time> · {{ page.categories | join: ' · ' | escape }}{% if page.author %} · {{ page.author | escape }}{% endif %}</p>{{ content }}{% if page.youtube_id and page.youtube_id != '' %}<h2>Video</h2><iframe class="video" src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id | escape }}" title="{{ page.title | escape }}" loading="lazy" allowfullscreen></iframe>{% endif %}<aside class="related"><h2>Continúa explorando</h2><a href="https://herenciaculturalcubana.org/">Visita nuestro sitio principal</a></aside></article>
