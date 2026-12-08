@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Pensar la Cuba del mañana: Herencia Cultural Cubana ante los desafíos de la transición"
-date: 2026-12-08
+date: 2026-12-09
 categories: [Herencia, Cuba]
 image: /assets/images/arielcubaysuhistoria.png
 ---
