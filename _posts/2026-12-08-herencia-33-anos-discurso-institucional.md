@@ -3,6 +3,7 @@ layout: post
 title: "Herencia Cultural Cubana: 33 años preservando la memoria de una nación"
 date: 2026-12-08
 categories: [Herencia Cultural Cubana, Cultura]
+images: /assets/images/cubanolibre2026.webp
 ---
 
 Durante el almuerzo conmemorativo de su trigésimo tercer año de trayectoria, Herencia Cultural Cubana reafirmó su compromiso con la preservación del patrimonio nacional. El discurso de bienvenida expresó el agradecimiento de la institución a quienes han contribuido generosamente a la causa cubana y al sostenimiento de su labor cultural.
