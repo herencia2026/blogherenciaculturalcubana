@@ -3,6 +3,7 @@ layout: post
 title: "Ariel Remos Jr.: la familia, el exilio y la herencia de una Cuba que no se olvida"
 date: 2026-12-08
 categories: [Herencia, Entrevistas]
+image: /assets/images/cubanoseolvida.webp
 ---
 
 La historia del exilio cubano también se escribe desde la intimidad de los hogares, en las conversaciones entre padres e hijos y en las tradiciones que sobreviven al paso del tiempo. En una entrevista concedida al programa *Cuba Libre Hoy*, Ariel Remos Jr., presidente de Herencia Cultural Cubana, compartió sus recuerdos familiares y explicó las razones que lo impulsan a preservar la identidad histórica y cultural de nuestra nación.
