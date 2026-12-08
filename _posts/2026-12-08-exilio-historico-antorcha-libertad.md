@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "La antorcha de la libertad: el mensaje del exilio histórico a las nuevas generaciones"
+title: "La antorcha de la libertad: el mensaje del exilio histórico a las nuevas generaciones. Palabras de Diego Suarez"
 date: 2026-12-08
 categories: [Historia, Exilio cubano]
+images: /assets/images/
 ---
 
 En un almuerzo marcado por la emoción y el compromiso patriótico, un representante del exilio histórico cubano ofreció un discurso que enlazó la memoria de la República con las aspiraciones democráticas de las nuevas generaciones. Nacido en 1926, el orador anunció que cumpliría cien años el 11 de noviembre de 2026.
@@ -25,6 +26,5 @@ El mensaje insistió en que los cubanos residentes en la isla y quienes viven fu
 
 Para Herencia Cultural Cubana, conservar testimonios como este significa preservar una dimensión fundamental de nuestra memoria colectiva. Más allá de las circunstancias políticas, las palabras del homenajeado nos invitan a reflexionar sobre la transmisión del patrimonio cívico, el valor de la identidad nacional y la responsabilidad de entregar a las generaciones futuras el conocimiento de nuestra historia.
 
-**Fuente:** Transcripción del discurso pronunciado durante un almuerzo de homenaje al exilio histórico cubano. La transcripción facilitada no identifica al orador ni precisa la fecha del acto.
 
 [Herencia Cultural Cubana](https://herenciaculturalcubana.org/)
