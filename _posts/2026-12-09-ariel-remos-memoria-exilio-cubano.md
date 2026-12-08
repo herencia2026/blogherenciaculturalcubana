@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ariel Remos Jr.: la familia, el exilio y la herencia de una Cuba que no se olvida"
-date: 2026-12-08
+date: 2026-12-09
 categories: [Herencia, Entrevistas]
 image: /assets/images/cubanoseolvida.webp
 ---

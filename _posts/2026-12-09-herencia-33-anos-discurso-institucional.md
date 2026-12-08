@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Herencia Cultural Cubana: 33 años preservando la memoria de una nación"
-date: 2026-12-08
+date: 2026-12-09
 categories: [Herencia Cultural Cubana, Cultura]
 image: /assets/images/cubanolibre2026.webp
 ---
