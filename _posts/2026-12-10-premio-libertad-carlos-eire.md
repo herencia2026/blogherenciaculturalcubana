@@ -3,6 +3,7 @@ layout: post
 title: "A diez años del Premio Libertad otorgado al profesor Carlos Eire"
 date: 2026-12-10
 categories: [Herencia Cultural Cubana, Premio Libertad]
+image:  /assets/images/premio-libertad-2016/09.jpeg
 ---
 
 En 2026 recordamos el décimo aniversario de una celebración memorable de Herencia Cultural Cubana: la entrega del Premio Libertad 2016 al doctor Carlos Eire, profesor de la Universidad de Yale y escritor de reconocimiento internacional.
