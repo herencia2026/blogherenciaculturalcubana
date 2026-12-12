@@ -1,7 +1,7 @@
 ---
 title: "Cuba Nostalgia 2011: rescatando el alma de Cuba en el exilio"
 date: 2026-12-12
-image: imagenes/portada.webp
+image: /assets/images/portada.webp
 ---
 
 # Cuba Nostalgia 2011: rescatando el alma de Cuba en el exilio
