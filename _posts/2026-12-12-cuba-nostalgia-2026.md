@@ -36,7 +36,7 @@ Muchos de los que aparecen en las imágenes a continuación han desaparecido fí
 
 *Descripciones de Luis Mejer, publicadas el 11 de diciembre de 2024.*
 
-![Mesa con las revistas Herencia, con Coqui Mejer, Chachi Kindelán (la mamá de Leslie Pantín) y Maggie Menocal.](imagenes/galeria-01.webp)
+![Mesa con las revistas Herencia, con Coqui Mejer, Chachi Kindelán (la mamá de Leslie Pantín) y Maggie Menocal.](/assets/images/imagenes/galeria-01.webp)
 
 *Mesa con las revistas Herencia, con Coqui Mejer, Chachi Kindelán (la mamá de Leslie Pantín) y Maggie Menocal.* [Fuente](https://www.facebook.com/photo/?fbid=27909770921971452)
 
