@@ -12,7 +12,7 @@ image: /assets/images/portada.webp
 
 *Publicado el 12 de diciembre de 2026.*
 
-![Bertie Bustamante, fundador de Herencia, con Rosa Leonor Whitmarsh, directora de Herencia, y Luis Mejer, presidente de Herencia.](/imagenes/portada.webp)
+![Bertie Bustamante, fundador de Herencia, con Rosa Leonor Whitmarsh, directora de Herencia, y Luis Mejer, presidente de Herencia.](/assets/images/imagenes/portada.webp)
 
 *Bertie Bustamante, fundador de Herencia, con Rosa Leonor Whitmarsh, directora de Herencia, y Luis Mejer, presidente de Herencia.* [Fuente](https://www.facebook.com/photo/?fbid=27909825531965991)
 
@@ -40,47 +40,47 @@ Muchos de los que aparecen en las imágenes a continuación han desaparecido fí
 
 *Mesa con las revistas Herencia, con Coqui Mejer, Chachi Kindelán (la mamá de Leslie Pantín) y Maggie Menocal.* [Fuente](https://www.facebook.com/photo/?fbid=27909770921971452)
 
-![Montaje de la isla de Cuba en cartón con Cecilio Martínez, Julio Lago, Alfredo Echevarría y Maggie Menocal, previo al montaje de las imágenes de los presidentes de la República de Cuba.](/imagenes/galeria-02.webp)
+![Montaje de la isla de Cuba en cartón con Cecilio Martínez, Julio Lago, Alfredo Echevarría y Maggie Menocal, previo al montaje de las imágenes de los presidentes de la República de Cuba.](/assets/images/imagenes/galeria-02.webp)
 
 *Montaje de la isla de Cuba en cartón con Cecilio Martínez, Julio Lago, Alfredo Echevarría y Maggie Menocal, previo al montaje de las imágenes de los presidentes de la República de Cuba.* [Fuente](https://www.facebook.com/photo/?fbid=27909734585308419)
 
-![Sergio Madinabeitia, Elicín Argüelles, Rosario Arango y Josefina Franca.](/imagenes/galeria-03.webp)
+![Sergio Madinabeitia, Elicín Argüelles, Rosario Arango y Josefina Franca.](/assets/images/imagenes/galeria-03.webp)
 
 *Sergio Madinabeitia, Elicín Argüelles, Rosario Arango y Josefina Franca.* [Fuente](https://www.facebook.com/photo/?fbid=27909883501960194)
 
-![Eloy Cepero con la tumbadora, haciendo música con Daysi Celia.](/imagenes/galeria-04.webp)
+![Eloy Cepero con la tumbadora, haciendo música con Daysi Celia.](/assets/images/imagenes/galeria-04.webp)
 
 *Eloy Cepero con la tumbadora, haciendo música con Daysi Celia.* [Fuente](https://www.facebook.com/photo/?fbid=27909862725295605)
 
-![Bertie y Maggie Bustamante con «Liborio», que nos ha acompañado en todas nuestras exhibiciones a través de los años.](/imagenes/galeria-05.webp)
+![Bertie y Maggie Bustamante con «Liborio», que nos ha acompañado en todas nuestras exhibiciones a través de los años.](/assets/images/imagenes/galeria-05.webp)
 
 *Bertie y Maggie Bustamante con «Liborio», que nos ha acompañado en todas nuestras exhibiciones a través de los años.* [Fuente](https://www.facebook.com/photo/?fbid=27909845898630621)
 
-![Cecilio y Nancy Martínez, asistentes de Herencia y coordinadores del montaje de la exhibición, frente a su montaje de los presidentes de la República de Cuba.](/imagenes/galeria-06.webp)
+![Cecilio y Nancy Martínez, asistentes de Herencia y coordinadores del montaje de la exhibición, frente a su montaje de los presidentes de la República de Cuba.](/assets/images/imagenes/galeria-06.webp)
 
 *Cecilio y Nancy Martínez, asistentes de Herencia y coordinadores del montaje de la exhibición, frente a su montaje de los presidentes de la República de Cuba.* [Fuente](https://www.facebook.com/photo/?fbid=27909762811972263)
 
-![Músicos en medio de su actuación con Luis Serrano, compositor y guitarrista, y Daysi Celia, compositora y pianista.](/imagenes/galeria-07.webp)
+![Músicos en medio de su actuación con Luis Serrano, compositor y guitarrista, y Daysi Celia, compositora y pianista.](/assets/images/imagenes/galeria-07.webp)
 
 *Músicos en medio de su actuación con Luis Serrano, compositor y guitarrista, y Daysi Celia, compositora y pianista.* [Fuente](https://www.facebook.com/photo/?fbid=27909835448631666)
 
-![Daysi Celia al piano con un conjunto musical de guaracha cubana.](/imagenes/galeria-08.webp)
+![Daysi Celia al piano con un conjunto musical de guaracha cubana.](/assets/images/imagenes/galeria-08.webp)
 
 *Daysi Celia al piano con un conjunto musical de guaracha cubana.* [Fuente](https://www.facebook.com/photo/?fbid=27909812711967273)
 
-![Rosa Leonor Whitmarsh, directora de Herencia; Sergio Madinabeitia; Bertie Bustamante, fundador de Herencia; Luis Mejer, presidente de Herencia; y Livia G.T. Alonso, directora de Herencia Kids.](/imagenes/galeria-09.webp)
+![Rosa Leonor Whitmarsh, directora de Herencia; Sergio Madinabeitia; Bertie Bustamante, fundador de Herencia; Luis Mejer, presidente de Herencia; y Livia G.T. Alonso, directora de Herencia Kids.](/assets/images/imagenes/galeria-09.webp)
 
 *Rosa Leonor Whitmarsh, directora de Herencia; Sergio Madinabeitia; Bertie Bustamante, fundador de Herencia; Luis Mejer, presidente de Herencia; y Livia G.T. Alonso, directora de Herencia Kids.* [Fuente](https://www.facebook.com/photo/?fbid=27909785955303282)
 
-![Vista del público durante la exhibición.](/imagenes/galeria-10.webp)
+![Vista del público durante la exhibición.](/assets/images/imagenes/galeria-10.webp)
 
 *Vista del público durante la exhibición.* [Fuente](https://www.facebook.com/photo/?fbid=27909878668627344)
 
-![Montaje: Ana María Sastre y Pepe Hernández Ibañez, directivos de Herencia.](/imagenes/galeria-11.webp)
+![Montaje: Ana María Sastre y Pepe Hernández Ibañez, directivos de Herencia.](/assets/images/imagenes/galeria-11.webp)
 
 *Montaje: Ana María Sastre y Pepe Hernández Ibañez, directivos de Herencia.* [Fuente](https://www.facebook.com/photo/?fbid=27909755218639689)
 
-![Montaje: Nery Ramos, dueña del negocio de muebles de teca, y Nancy Delgado, asistente de Herencia.](/imagenes/galeria-12.webp)
+![Montaje: Nery Ramos, dueña del negocio de muebles de teca, y Nancy Delgado, asistente de Herencia.](/assets/images/imagenes/galeria-12.webp)
 
 *Montaje: Nery Ramos, dueña del negocio de muebles de teca, y Nancy Delgado, asistente de Herencia.* [Fuente](https://www.facebook.com/photo/?fbid=27909747941973750)
 
