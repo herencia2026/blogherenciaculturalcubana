@@ -1,8 +1,8 @@
 ---
 title: 'Herencia Cultural Cubana recibe el premio «Cartas a Elpidio»'
 date: 2026-12-16
-author: 'Ariel Remos'
-image: 'premio-cartas-a-elpidio.webp'
+author: Ariel Remos
+image: /assets/images/palabras-ariel-varela.webp
 ---
 
 **Por Ariel Remos**
