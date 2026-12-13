@@ -3,7 +3,7 @@ title: "Convocatoria de donaciones para honrar al Padre Félix Varela"
 date: 2026-12-13
 category: "Patrimonio cubano"
 tags: ["Félix Varela", "Fundación Varela", "Historia de Cuba"]
-image: /assets/images/busto varela.webp
+image: /assets/images/busto-varela.webp
 ---
 (![Promoción](/assets/images/busto-varela.webp)
 
