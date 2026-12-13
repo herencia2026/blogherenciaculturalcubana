@@ -5,8 +5,8 @@ category: "Patrimonio cubano"
 tags: ["Félix Varela", "Fundación Varela", "Historia de Cuba"]
 image: /assets/images/busto varela.webp
 ---
+![Promoción](/assets/images/busto varela.webp)
 
-Promoción image: /assets/images/busto varela.webp
 La Fundación Padre Félix Varela promueve una campaña de recaudación de fondos para la realización de un busto en homenaje al ilustre sacerdote, educador y patriota cubano.
 
 Esta iniciativa busca preservar nuestro patrimonio histórico, honrar su memoria y transmitir su legado intelectual, espiritual y patriótico a las nuevas generaciones.
