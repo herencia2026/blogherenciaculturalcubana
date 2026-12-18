@@ -1,7 +1,7 @@
 ---
 title: "Enrique Chía: el exilio cubano pierde a una de sus glorias musicales"
 date: 2026-12-18
-cover: /assets/images/enrique-chia-piano.webp
+image: /assets/images/enrique-chia-piano.webp
 excerpt: "Recordamos al maestro Enrique Chía, su extraordinaria trayectoria profesional y su legado musical, recogido por la revista Herencia en 2011."
 ---
 
