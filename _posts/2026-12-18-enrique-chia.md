@@ -11,6 +11,8 @@ excerpt: "Recordamos al maestro Enrique Chía, su extraordinaria trayectoria pro
 
 ![Enrique Chía acompañado de David Cabarrocas y Luis Mejer](/assets/images/enrique-chia-cabarrocas-mejer.webp)
 
+El maestro Enrique Chia al centro junto a David Cabarrocas, izquierda, y Luis Mejer, ex-presidente de Herencia Cultural Cubana.
+
 Anoche falleció el maestro Enrique Chia, rodeado de su querida familia. El maestro Chia tuvo una vida ilustre, llena de numerosos logros tanto en su trayectoria empresarial como musical. Se graduó en Química en West Georgia College y obtuvo una maestría y un doctorado en Georgia Tech, donde fue incorporado al Salón de la Fama de la Ingeniería por sus contribuciones a la industria del alambre. Trabajó durante 30 años en Southwire Company, donde le fueron concedidas 46 patentes estadounidenses en el campo de la metalurgia.
 
 Posteriormente, se convirtió en director de operaciones de American Fine Wire.
