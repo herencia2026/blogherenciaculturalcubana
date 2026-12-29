@@ -1,4 +1,4 @@
-image: [monumento-varela.jpeg](monumento-varela.jpeg)
+image: /assets/images/monumento-varela.jpeg)
 
 # El Padre Félix Varela: entre la esperanza de su beatificación y un nuevo monumento a su legado
 
