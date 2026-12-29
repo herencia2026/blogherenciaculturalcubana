@@ -1,4 +1,12 @@
-image: /assets/images/monumento-varela.jpeg)
+---
+title: "El Padre Félix Varela: entre la esperanza de su beatificación y un nuevo monumento a su legado"
+date: 2026-12-28
+author: "Herencia Cultural"
+description: "La causa de beatificación del Padre Félix Varela y el proyecto de un monumento en Miami."
+image: /assets/images/monumento-varela.jpeg
+categories: ["Historia de Cuba", "Cultura cubana"]
+tags: ["Padre Félix Varela", "Beatificación", "Fundación Padre Félix Varela", "Antuan Rodríguez", "Miami", "Herencia Cultural"]
+---
 
 # El Padre Félix Varela: entre la esperanza de su beatificación y un nuevo monumento a su legado
 
