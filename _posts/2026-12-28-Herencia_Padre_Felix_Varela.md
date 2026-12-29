@@ -18,7 +18,7 @@ Declarado venerable en 2012 por el papa Benedicto XVI, Varela representa un ejem
 
 Paralelamente, la Fundación Padre Félix Varela impulsa la realización de un monumento concebido por el artista cubano Antuan Rodríguez. La propuesta contempla su instalación en los jardines del Big Five Club de Miami, con el propósito de concluir la obra en 2027.
 
-![Visualización del proyecto escultórico en los jardines del Big Five Club, generada con IA y publicada en Ecos de Varela.](monumento-varela.jpeg)
+![Visualización del proyecto escultórico en los jardines del Big Five Club, generada con IA y publicada en Ecos de Varela.](/assets/images/monumento-varela.jpeg)
 
 El proyecto posee un profundo simbolismo. En lugar de descansar sobre un pedestal convencional, la figura del sacerdote se eleva sobre una columna de libros que evocan su producción intelectual, incluyendo obras fundamentales como *El Habanero* y *Cartas a Elpidio*.
 
